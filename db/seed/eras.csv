@@ -1,0 +1,6 @@
+id,name,sort_order,description
+bronze-iron-age,Bronze & Iron Age,1,"Early river-valley states, Near Eastern palace empires, and Old-World agrarian powers before 600 BCE."
+classical-antiquity,Classical Antiquity,2,"Hellenistic, Persian, Roman, South Asian, East Asian, and Mesoamerican empires peaking between 600 BCE and 500 CE."
+medieval-golden-age,Medieval & Golden Age,3,"Islamic caliphates, Byzantine renewal, steppe khanates, feudal European realms, and Andean/West African empires (500–1500 CE)."
+early-modern,Early Modern Imperial,4,"Gunpowder empires of Eurasia, transoceanic maritime networks, and early global colonial empires (1500–1815 CE)."
+modern-industrial,Modern & Industrial,5,"Industrialized global empires, continental federations, decolonization-era states, and twentieth-century superpowers (1815–1991 CE)."

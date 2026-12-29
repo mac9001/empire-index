@@ -1,0 +1,7 @@
+id,name,sort_order,description
+external-conquest,External Conquest,1,"Overthrown or absorbed by rival imperial armies, invasions, or decisive wartime coalitions."
+civil-war-fragmentation,Civil War & Fragmentation,2,"Dissolved into competing successor states through succession crises, regional revolts, or elite fracture."
+economic-overextension,Economic Overextension,3,"Weakened by fiscal strain, inflation, trade-route shifts, or the unsustainable cost of defending vast frontiers."
+decolonization-reform,Decolonization & Reform,4,"Transformed through independence movements, constitutional transition, treaty dissolution, or peaceful restructuring."
+dynastic-transition,Dynastic Transition,5,"Ended as an autonomous ruling house while leaving core institutional, territorial, or cultural structures to a direct successor."
+environmental-crisis,Environmental Crisis,6,"Destabilized by prolonged drought, shifting rivers, famine, plague, or ecological stress undermining agrarian taxation."

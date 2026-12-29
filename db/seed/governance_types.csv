@@ -1,0 +1,7 @@
+id,name,sort_order,description
+autocratic-monarchy,Autocratic Monarchy,1,"Centralized rule under an emperor, pharaoh, shah, or divine sovereign with direct court command over provinces and armies."
+bureaucratic-empire,Bureaucratic Empire,2,"Administrative states sustained by meritocratic exams, codified law, tax registries, road networks, and salaried governors."
+feudal-confederation,Feudal & Confederated Realm,3,"Composite empires uniting semi-autonomous duchies, client kings, tribute cities, or imperial electors under a paramount crown."
+maritime-thalassocracy,Maritime Thalassocracy,4,"Sea-borne trading empires projecting power through fortified ports, island choke points, merchant fleets, and naval superiority."
+nomadic-khanate,Nomadic Khanate,5,"Mobile steppe polities organized around decimal military formations, cavalry logistics, pastoral tribute, and dynastic appanages."
+constitutional-colonial,Constitutional & Industrial Empire,6,"Parliamentary, industrial, or party-state empires administering global territories through steam, rail, telegraph, and modern ministries."
