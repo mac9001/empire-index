@@ -1,0 +1,213 @@
+empire_id,landmark_id,landmark_name,city,relation_type,note,has_image
+roman-empire,colosseum,Colosseum,Rome,capital-monument,"Iconic Flavian amphitheatre seating 50,000 spectators in the heart of Rome.",1
+roman-empire,pantheon,Panthéon,Paris,religious-center,Unreinforced concrete dome engineering marvel commissioned in its present form by Hadrian.,1
+roman-empire,roman-forum,Roman Forum,Rome,capital-monument,"Civic, judicial, and ceremonial nerve center of the Roman state.",1
+roman-empire,pompeii-archaeological-park,Pompeii Archaeological Park,Pompeii,capital-monument,"Intact snapshot of Roman urban housing, baths, and commerce preserved by Vesuvius.",1
+roman-empire,hadrian-s-wall,Hadrian's Wall,Northumbria,fortification,Stone frontier rampart marking Rome’s northernmost boundary in Britain.,1
+roman-empire,hadrian-s-villa-villa-adriana,Hadrian's Villa (Villa Adriana),Tivoli,imperial-palace,Sprawling imperial retreat echoing Greek and Egyptian architectural motifs.,1
+roman-empire,diocletian-s-palace,Diocletian's Palace,Split,imperial-palace,"Fortified retirement palace forming the urban core of modern Split, Croatia.",1
+roman-empire,castel-sant-angelo,Castel Sant'Angelo,Rome,tomb-memorial,Mausoleum of Hadrian later transformed into a fortified papal citadel.,1
+roman-empire,pont-du-gard,Pont du Gard,Vers-Pont-du-Gard,engineering-wonder,Three-tier Roman aqueduct bridge supplying spring water to Nemausus (Nîmes).,1
+roman-empire,aqueduct-of-segovia,Aqueduct of Segovia,Segovia,engineering-wonder,Mortar-free granite aqueduct arches spanning central Spain for two millennia.,1
+roman-empire,ephesus-library-of-celsus,Ephesus & Library of Celsus,Selçuk,capital-monument,Monumental marble facade celebrating civic literacy in Roman Asia Minor.,1
+roman-empire,baalbek-temple-of-bacchus-jupiter,Baalbek (Temple of Bacchus & Jupiter),Baalbek,religious-center,Colossal Roman sanctuary complex built with the ancient world’s largest monoliths.,1
+roman-empire,aspendos-roman-theatre,Aspendos Roman Theatre,Antalya,engineering-wonder,Best-preserved Roman stone theatre showcasing near-perfect stage acoustics.,1
+roman-empire,jerash-gerasa,Jerash (Gerasa),Jerash,capital-monument,"Colonnaded Decapolis city preserving triumphal arches, plazas, and hippodrome.",1
+roman-empire,arena-di-verona,Arena di Verona,Verona,capital-monument,First-century marble amphitheatre still hosting live performances today.,1
+roman-empire,nimes-arena,Nîmes Arena,Nîmes,capital-monument,Elliptical double-tiered Roman amphitheatre standing intact in southern Gaul.,1
+roman-empire,roman-theatre-of-alexandria,Roman Theatre of Alexandria,Alexandria,capital-monument,Marble odeon testifying to urban life in Roman-era Egypt.,1
+roman-empire,cordoba-roman-bridge,Córdoba Roman Bridge,Córdoba,engineering-wonder,Sixteen-arch Guadalquivir crossing originally laid along the Via Augusta.,1
+roman-empire,st-paul-s-outside-the-walls,St. Paul's Outside the Walls,Rome,religious-center,Imperial basilica founded by Constantine over the apostle Paul’s shrine.,1
+british-empire,buckingham-palace,Buckingham Palace,London,imperial-palace,Official London residence of the British monarchy since Queen Victoria.,1
+british-empire,palace-of-westminster,Palace of Westminster,London,capital-monument,Seat of the imperial Parliament governing the worldwide British Empire.,1
+british-empire,big-ben-elizabeth-tower,Big Ben (Elizabeth Tower),London,capital-monument,Global horological icon of Victorian London and Greenwich timekeeping.,1
+british-empire,tower-of-london,Tower of London,London,fortification,"Royal fortress, treasury, mint, and crown-jewel vault on the Thames.",1
+british-empire,westminster-abbey,Westminster Abbey,London,religious-center,"Coronation church and pantheon of monarchs, statesmen, and scientists.",1
+british-empire,windsor-castle,Windsor Castle,Windsor,imperial-palace,Oldest continuously occupied royal castle anchoring British dynastic continuity.,1
+british-empire,british-museum-great-court,British Museum Great Court,London,capital-monument,Repository of world archaeology assembled during the height of British expansion.,1
+british-empire,st-paul-s-cathedral,St Paul's Cathedral,London,religious-center,Christopher Wren’s monumental dome overlooking imperial London’s skyline.,1
+british-empire,edinburgh-castle,Edinburgh Castle,Edinburgh,fortification,Volcanic-rock stronghold anchoring Scottish crown heritage inside the Union.,1
+british-empire,gateway-of-india,Gateway of India,Mumbai,capital-monument,Indo-Saracenic ceremonial arch marking imperial arrivals in Bombay.,1
+british-empire,victoria-memorial,Victoria Memorial,Kolkata,tomb-memorial,Grand white-marble monument honoring Queen Victoria in Calcutta.,1
+british-empire,victoria-terminus-chhatrapati-shivaji-maharaj-terminus,Victoria Terminus (Chhatrapati Shivaji Maharaj Terminus),Mumbai,engineering-wonder,Victorian Gothic railway hub symbolizing British India’s rail network.,1
+british-empire,sydney-harbour-bridge,Sydney Harbour Bridge,Sydney,engineering-wonder,Steel-arch span linking the interwar imperial port city of Sydney.,1
+british-empire,edinburgh-scott-monument,Edinburgh Scott Monument,Edinburgh,capital-monument,Towering Victorian Gothic memorial crowning Scotland’s capital.,1
+ottoman-empire,blue-mosque-sultan-ahmed-mosque,Blue Mosque (Sultan Ahmed Mosque),Istanbul,religious-center,Cascading dome and six-minaret masterpiece facing Hagia Sophia in Istanbul.,1
+ottoman-empire,suleymaniye-mosque,Süleymaniye Mosque,Istanbul,religious-center,Mimar Sinan’s imperial mosque complex celebrating Suleiman the Magnificent.,1
+ottoman-empire,dolmabahce-palace,Dolmabahçe Palace,Istanbul,imperial-palace,Bosphorus administrative palace reflecting late Ottoman modernization.,1
+ottoman-empire,grand-bazaar,Grand Bazaar,Istanbul,capital-monument,One of the world’s oldest covered commercial markets commissioned after 1453.,1
+ottoman-empire,galata-tower,Galata Tower,Istanbul,fortification,Medieval stone watchtower incorporated into the imperial Golden Horn skyline.,1
+ottoman-empire,hagia-sophia,Hagia Sophia,Istanbul,religious-center,Converted into the Ottomans’ premier imperial mosque under Mehmed II in 1453.,1
+ottoman-empire,dubrovnik-city-walls,Dubrovnik City Walls,Dubrovnik,fortification,Maritime republic ramparts prospering as a wealthy Ottoman tributary port.,1
+ottoman-empire,kotor-fortress-bay,Kotor Fortress & Bay,Kotor,fortification,Adriatic coastal bastion guarding the western Ottoman-Venetian frontier.,1
+byzantine-empire,hagia-sophia,Hagia Sophia,Istanbul,religious-center,"Justinian I’s pendentive-dome cathedral, unrivaled for a millennium.",1
+byzantine-empire,basilica-cistern,Basilica Cistern,Istanbul,engineering-wonder,Subterranean vaulted water reservoir sustaining Constantinople during sieges.,1
+byzantine-empire,ohrid-st-john-at-kaneo,Ohrid St. John at Kaneo,Ohrid,religious-center,Byzantine-style cliffside church overlooking Lake Ohrid.,1
+byzantine-empire,rila-monastery,Rila Monastery,Rila,religious-center,Mountain sanctuary anchored in Orthodox Byzantine cultural traditions.,1
+achaemenid-empire,persepolis,Persepolis,Marvdasht,imperial-palace,Ceremonial terrace capital receiving delegations from across twenty satrapies.,1
+achaemenid-empire,pasargadae-tomb-of-cyrus-the-great,Pasargadae (Tomb of Cyrus the Great),Pasargadae,tomb-memorial,Minimalist limestone gabled tomb honoring founder Cyrus the Great.,1
+safavid-empire,naqsh-e-jahan-square,Naqsh-e Jahan Square,Isfahan,capital-monument,Grand Isfahan plaza framed by tiled Safavid mosques and royal pavilions.,1
+sasanian-empire,bam-citadel-arg-e-bam,Bam Citadel (Arg-e Bam),Bam,fortification,Colossal mudbrick oasis fortress dominating Silk Road routes through Iran.,1
+qin-dynasty,terracotta-army,Terracotta Army,Xi'an,tomb-memorial,Thousands of life-sized clay warriors guarding Qin Shi Huang’s mausoleum.,1
+qin-dynasty,great-wall-of-china-badaling-mutianyu,Great Wall of China (Badaling & Mutianyu),Beijing,fortification,Early northern walls linked under Qin Shi Huang into a unified defense line.,1
+han-dynasty,mogao-caves-dunhuang,Mogao Caves (Dunhuang),Dunhuang,religious-center,Desert cliffside sanctuaries initiated along the Han Silk Road western gate.,1
+tang-dynasty,longmen-grottoes,Longmen Grottoes,Luoyang,religious-center,Monumental cliff-carved Buddha statues peaking under Tang imperial patronage.,1
+tang-dynasty,leshan-giant-buddha,Leshan Giant Buddha,Leshan,religious-center,World’s largest pre-modern stone Buddha carved beside three converging rivers.,1
+tang-dynasty,west-lake-hangzhou,West Lake (Hangzhou),Hangzhou,capital-monument,Celebrated literary and scenic lake basin dredged and celebrated since Tang times.,1
+song-dynasty,west-lake-hangzhou,West Lake (Hangzhou),Hangzhou,capital-monument,Heartland aesthetic landmark surrounding the Southern Song capital Lin’an.,1
+ming-dynasty,forbidden-city-palace-museum,Forbidden City (Palace Museum),Beijing,imperial-palace,Sprawling timber-framed imperial palace complex erected under Yongle.,1
+ming-dynasty,temple-of-heaven,Temple of Heaven,Beijing,religious-center,Concentric imperial sanctuary where emperors performed annual harvest rites.,1
+ming-dynasty,great-wall-of-china-badaling-mutianyu,Great Wall of China (Badaling & Mutianyu),Beijing,fortification,Iconic brick-and-stone watchtower ridges reconstructed during the Ming era.,1
+qing-dynasty,forbidden-city-palace-museum,Forbidden City (Palace Museum),Beijing,imperial-palace,"Seat of Qing emperors presiding over Manchuria, Mongolia, Tibet, and China.",1
+qing-dynasty,summer-palace-yiheyuan,Summer Palace (Yiheyuan),Beijing,imperial-palace,Lakeside imperial garden complex rebuilt during the late Qing Dynasty.,1
+qing-dynasty,temple-of-heaven,Temple of Heaven,Beijing,religious-center,Annual ceremonial axis maintained by Qing monarchs until 1911.,1
+qing-dynasty,potala-palace,Potala Palace,Lhasa,imperial-palace,Winter seat of the Dalai Lama during the Qing protectorate era.,1
+qing-dynasty,harbin-saint-sophia-cathedral,Harbin Saint Sophia Cathedral,Harbin,religious-center,Late-Qing era railway hub monument along the Manchurian frontier.,1
+tibetan-empire,potala-palace,Potala Palace,Lhasa,imperial-palace,Constructed on Marpo Ri hilltop first fortified by Songtsen Gampo.,1
+yuan-dynasty,great-wall-of-china-badaling-mutianyu,Great Wall of China (Badaling & Mutianyu),Beijing,fortification,Northern pass corridor linking the Yuan capital Dadu with the steppe heartland.,1
+mongol-empire,great-wall-of-china-badaling-mutianyu,Great Wall of China (Badaling & Mutianyu),Beijing,fortification,Strategic frontier breached during Genghis Khan’s northern China campaigns.,1
+maurya-empire,sanchi-stupa-great-stupa,Sanchi Stupa (Great Stupa),Sanchi,religious-center,Hemispherical stone relic mound originally commissioned by Emperor Ashoka.,1
+gupta-empire,ajanta-caves,Ajanta Caves,Aurangabad,religious-center,Rock-cut Buddhist mural caves reaching artistic perfection under Gupta sway.,1
+chola-empire,brihadisvara-temple,Brihadisvara Temple,Thanjavur,religious-center,Granite Dravidian temple engineered by Rajaraja I in Thanjavur.,1
+chola-empire,mahabalipuram-shore-temple,Mahabalipuram Shore Temple,Mamallapuram,religious-center,Early coastal Tamil stone architecture influencing later Chola design.,1
+vijayanagara-empire,hampi-group-of-monuments,Hampi Group of Monuments,Hampi,capital-monument,"Boulder-strewn royal center of chariots, bazaars, and granite pillared halls.",1
+mughal-empire,taj-mahal,Taj Mahal,Agra,tomb-memorial,White-marble mausoleum built by Shah Jahan honoring Mumtaz Mahal in Agra.,1
+mughal-empire,red-fort-lal-qila,Red Fort (Lal Qila),Delhi,imperial-palace,Red-sandstone octagonal palace fortress anchoring Mughal Shahjahanabad.,1
+mughal-empire,humayun-s-tomb,Humayun's Tomb,Delhi,tomb-memorial,Charbagh garden tomb setting the architectural blueprint for the Taj Mahal.,1
+mughal-empire,amber-fort-amer,Amber Fort (Amer),Jaipur,fortification,Rajput hillside stronghold integrated via royal alliance into the Mughal court.,1
+mughal-empire,hawa-mahal-palace-of-winds,Hawa Mahal (Palace of Winds),Jaipur,imperial-palace,Pink-sandstone latticework palace in late-Mughal era Jaipur.,1
+mughal-empire,jaisalmer-fort-sonar-qila,Jaisalmer Fort (Sonar Qila),Jaisalmer,fortification,Living desert sandstone citadel defending western trade routes.,1
+mughal-empire,mehrangarh-fort,Mehrangarh Fort,Jodhpur,fortification,Towering clifftop citadel dominating Marwar during the Mughal centuries.,1
+mughal-empire,charminar,Charminar,Hyderabad,capital-monument,Four-minaret gateway arch embodying Deccan Indo-Islamic urban design.,1
+maratha-empire,ellora-ajanta-caves-kailasa-temple,Ellora & Ajanta Caves (Kailasa Temple),Aurangabad,religious-center,Monumental Deccan monolithic temple landscape inside the Maratha heartland.,1
+maratha-empire,mysore-palace-amba-vilas,Mysore Palace (Amba Vilas),Mysuru,imperial-palace,Southern royal seat contending in late-eighteenth-century Deccan politics.,1
+delhi-sultanate,khajuraho-group-of-monuments,Khajuraho Group of Monuments,Khajuraho,religious-center,Medieval northern Indian temple complex predating and outlasting the Sultanate.,1
+delhi-sultanate,konark-sun-temple,Konark Sun Temple,Konark,religious-center,Monumental chariot temple erected in eastern India during the Sultanate century.,1
+khmer-empire,angkor-wat,Angkor Wat,Siem Reap,religious-center,World’s largest religious monument surrounded by a precision hydraulic moat.,1
+khmer-empire,bayon-temple-angkor-thom,Bayon Temple (Angkor Thom),Siem Reap,capital-monument,Jayavarman VII’s walled royal city crowned by towering smiling stone faces.,1
+khmer-empire,ta-prohm,Ta Prohm,Siem Reap,religious-center,Monastic temple complex demonstrating sandstone construction intertwined with jungle roots.,1
+khmer-empire,banteay-srei,Banteay Srei,Siem Reap,religious-center,Intricately carved pink-sandstone jewel of classic Khmer artistry.,1
+srivijaya,borobudur-temple,Borobudur Temple,Magelang,religious-center,Nine-tiered volcanic-stone Buddhist mandala rising from central Java.,1
+majapahit,prambanan-temple-compounds,Prambanan Temple Compounds,Sleman,religious-center,Soaring Hindu spire sanctuary preserving classical Javanese temple traditions.,1
+ayutthaya-kingdom,ayutthaya-historical-park-wat-mahathat,Ayutthaya Historical Park (Wat Mahathat),Ayutthaya,capital-monument,Island capital ruins reflecting Ayutthaya’s cosmopolitan golden age.,1
+ayutthaya-kingdom,sukhothai-historical-park,Sukhothai Historical Park,Sukhothai,religious-center,Early Thai royal center absorbed into the expanding Ayutthaya kingdom.,1
+pagan-kingdom,bagan-archaeological-zone,Bagan Archaeological Zone,Bagan,religious-center,Sweeping Irrawaddy plain dotted with thousands of brick stupas and temples.,1
+pagan-kingdom,shwedagon-pagoda,Shwedagon Pagoda,Yangon,religious-center,Revered gilded stupa anchoring Burmese Theravada Buddhist devotion.,1
+empire-of-japan,meiji-jingu-shrine,Meiji Jingu Shrine,Tokyo,religious-center,Forested Tokyo shrine dedicated to the spirits of Emperor Meiji and Empress Shoken.,1
+empire-of-japan,osaka-castle,Osaka Castle,Osaka,fortification,Reconstructed urban castle symbolizing Japan’s transition to modern centralization.,1
+empire-of-japan,himeji-castle,Himeji Castle,Himeji,fortification,Iconic white-plastered hilltop keep preserved throughout Japan’s imperial modernization.,1
+joseon-dynasty,gyeongbokgung-palace,Gyeongbokgung Palace,Seoul,imperial-palace,Primary northern royal palace constructed for the Joseon Dynasty in 1395.,1
+joseon-dynasty,changdeokgung-palace-secret-garden,Changdeokgung Palace & Secret Garden,Seoul,imperial-palace,UNESCO-listed palace harmonizing timber halls with terrain contours.,1
+joseon-dynasty,suwon-hwaseong-fortress,Suwon Hwaseong Fortress,Suwon,fortification,Scientific late-Joseon brick-and-stone bastion combining Eastern and Western engineering.,1
+silla,bulguksa-seokguram-grotto,Bulguksa & Seokguram Grotto,Gyeongju,religious-center,Crown jewel of Unified Silla Buddhist stonework in Gyeongju.,1
+silla,gyeongju-cheomseongdae-observatory,Gyeongju Cheomseongdae Observatory,Gyeongju,engineering-wonder,Oldest surviving astronomical observation tower in East Asia.,1
+goguryeo,bulguksa-seokguram-grotto,Bulguksa & Seokguram Grotto,Gyeongju,religious-center,Regional Three Kingdoms heritage reflecting intense peninsula-wide exchange.,1
+rashidun-caliphate,masjid-al-haram-great-mosque-of-mecca,Masjid al-Haram (Great Mosque of Mecca),Mecca,religious-center,Sacred center expanded under Umar and Uthman as early Islam united Arabia.,1
+rashidun-caliphate,al-masjid-an-nabawi,Al-Masjid an-Nabawi,Medina,religious-center,Prophet’s Mosque in Medina serving as the Rashidun Caliphate’s first seat of government.,1
+umayyad-caliphate,dome-of-the-rock,Dome of the Rock,Jerusalem,religious-center,Golden-domed octagonal shrine commissioned by Abd al-Malik in 691 CE.,1
+umayyad-caliphate,mezquita-catedral-patio-de-los-naranjos,Mezquita-Catedral Patio de los Naranjos,Córdoba,religious-center,Forest of double-tiered horseshoe arches built by the Umayyads of Córdoba.,1
+umayyad-caliphate,mosque-cathedral-of-cordoba,Mosque-Cathedral of Córdoba,Córdoba,religious-center,Iconic monument of Umayyad architectural engineering in Al-Andalus.,1
+umayyad-caliphate,alhambra,Alhambra,Granada,imperial-palace,Later Andalusi hilltop palace continuing Iberian Islamic geometric arts.,1
+umayyad-caliphate,alhambra-generalife,Alhambra Generalife,Granada,imperial-palace,Terraced garden courtyards exemplifying Moorish hydraulic design.,1
+abbasid-caliphate,ibn-tulun-mosque,Ibn Tulun Mosque,Cairo,religious-center,Abbasid-era brick courtyard mosque featuring a famous spiral minaret.,1
+fatimid-caliphate,al-azhar-mosque,Al-Azhar Mosque,Cairo,religious-center,Founded in 970 CE as the intellectual heart of newly planned Fatimid Cairo.,1
+mamluk-sultanate,citadel-of-saladin-mosque-of-muhammad-ali,Citadel of Saladin & Mosque of Muhammad Ali,Cairo,fortification,Hilltop Cairo fortress serving as the administrative seat of Mamluk sultans.,1
+mamluk-sultanate,al-azhar-mosque,Al-Azhar Mosque,Cairo,religious-center,Restored and expanded as a bastion of Sunni scholarship under Mamluk patronage.,1
+old-kingdom-egypt,great-pyramid-of-giza,Great Pyramid of Giza,Giza,tomb-memorial,Colossal limestone tomb of Pharaoh Khufu dominating the Giza Plateau.,1
+old-kingdom-egypt,great-sphinx-of-giza,Great Sphinx of Giza,Giza,capital-monument,Monolithic guardian sculpture watching over the royal pyramid complex.,1
+old-kingdom-egypt,pyramid-of-djoser-step-pyramid,Pyramid of Djoser (Step Pyramid),Saqqara,tomb-memorial,World’s earliest large-scale cut-stone monument at Saqqara.,1
+middle-kingdom-egypt,karnak-temple-complex,Karnak Temple Complex,Luxor,religious-center,Initiated during the Middle Kingdom before sprawling into Egypt’s largest temple.,1
+new-kingdom-egypt,karnak-temple-complex,Karnak Temple Complex,Luxor,religious-center,Hypostyle hall and obelisk sanctuary honoring Amun-Ra at Thebes.,1
+new-kingdom-egypt,luxor-temple,Luxor Temple,Luxor,religious-center,Ceremonial avenue sanctuary linked directly to Karnak by ram-headed sphinxes.,1
+new-kingdom-egypt,valley-of-the-kings,Valley of the Kings,Luxor,tomb-memorial,Rock-cut subterranean necropolis housing pharaohs from Thutmose I to Ramesses XI.,1
+new-kingdom-egypt,temple-of-hatshepsut,Temple of Hatshepsut,Luxor,tomb-memorial,Three-tiered limestone mortuary terrace rising sharply from Deir el-Bahari cliffs.,1
+new-kingdom-egypt,abu-simbel-temples,Abu Simbel Temples,Abu Simbel,capital-monument,Colossal rock-hewn twin temples built by Ramesses II along Egypt’s Nubian frontier.,1
+new-kingdom-egypt,colossi-of-memnon,Colossi of Memnon,Luxor,capital-monument,Twin seated quartzite statues originally guarding Amenhotep III’s mortuary temple.,1
+ptolemaic-kingdom,edfu-temple-temple-of-horus,Edfu Temple (Temple of Horus),Edfu,religious-center,Exceptionally intact Ptolemaic sandstone sanctuary preserving hieroglyphic decrees.,1
+ptolemaic-kingdom,philae-temple,Philae Temple,Aswan,religious-center,Island temple complex dedicated to Isis at the southern Nile cataract.,1
+ptolemaic-kingdom,dendera-temple-complex,Dendera Temple Complex,Qena,religious-center,Greco-Roman astronomical zodiac ceiling and Hathor temple sanctuary.,1
+neo-babylonian-empire,babylon-ishtar-gate-site,Babylon (Ishtar Gate Site),Hillah,capital-monument,Glazed cobalt-blue brick gateway anchoring Nebuchadnezzar’s Processional Way.,1
+neo-sumerian-empire,ziggurat-of-ur,Ziggurat of Ur,Nasiriyah,religious-center,Stepped mudbrick temple mound built by Ur-Nammu for the moon god Nanna.,1
+akkadian-empire,ziggurat-of-ur,Ziggurat of Ur,Nasiriyah,religious-center,Mesopotamian urban tradition flourishing right after the Akkadian heartland era.,1
+neo-assyrian-empire,byblos-citadel,Byblos Citadel,Byblos,fortification,Ancient Levantine port city falling under Neo-Assyrian vassal tribute networks.,1
+carthaginian-empire,carthage-archaeological-site,Carthage Archaeological Site,Tunis,capital-monument,Twin naval harbours and Tophet ruins of Rome’s great western Mediterranean rival.,1
+nabataean-kingdom,petra-al-khazneh-treasury,Petra (Al-Khazneh & Treasury),Wadi Musa,tomb-memorial,Rose-red sandstone rock-cut tomb framing the narrow Siq caravan entry.,1
+nabataean-kingdom,petra-monastery-ad-deir,Petra Monastery (Ad-Deir),Wadi Musa,religious-center,Colossal highland rock facade overlooking Petra’s arid canyon network.,1
+palmyrene-empire,palmyra-bel-triumphal-arch,Palmyra (Bel & Triumphal Arch),Tadmur,capital-monument,Grand colonnaded desert caravan metropolis ruled briefly by Queen Zenobia.,1
+kingdom-of-aksum,aksum-obelisks,Aksum Obelisks,Axum,tomb-memorial,Towering monolithic carved granite stelae marking ancient Aksumite royal tombs.,1
+ethiopian-empire,rock-hewn-churches-of-lalibela-bete-giyorgis,Rock-Hewn Churches of Lalibela (Bete Giyorgis),Lalibela,religious-center,Monolithic cruciform church carved directly downward from solid volcanic rock.,1
+mali-empire,great-mosque-of-djenne,Great Mosque of Djenné,Djenné,religious-center,Monumental Sudano-Sahelian adobe mosque tradition rooted in Mali Empire prosperity.,1
+songhai-empire,great-mosque-of-djenne,Great Mosque of Djenné,Djenné,religious-center,Strategic Niger bend commercial center thriving under Songhai governance.,1
+inca-empire,machu-picchu,Machu Picchu,Cusco Region,imperial-palace,High-altitude dry-stone royal estate perched above the Urubamba gorge.,1
+inca-empire,sacsayhuaman,Sacsayhuamán,Cusco,fortification,Cyclopean zigzag limestone terrace walls guarding the northern edge of Cusco.,1
+inca-empire,ollantaytambo-fortress,Ollantaytambo Fortress,Ollantaytambo,fortification,Terraced royal estate and Sacred Valley stronghold resisting Spanish advance.,1
+inca-empire,plaza-de-armas-cathedral-of-cusco,Plaza de Armas & Cathedral of Cusco,Cusco,capital-monument,Built directly atop the central ceremonial square of the Inca Empire.,1
+maya-classic-period,tikal-national-park-temple-i,Tikal National Park (Temple I),Flores,religious-center,Steep limestone pyramid rising above the Petén rainforest canopy.,1
+maya-classic-period,palenque-maya-ruins,Palenque Maya Ruins,Palenque,imperial-palace,Elaborate stucco relief palaces and Tomb of Pakal in Chiapas.,1
+maya-classic-period,copan-maya-ruins,Copán Maya Ruins,Copán Ruinas,capital-monument,Hieroglyphic stairway showcasing the longest surviving Maya dynastic inscription.,1
+maya-classic-period,uxmal-pyramid-of-the-magician,Uxmal (Pyramid of the Magician),Santa Elena,religious-center,Rounded Puuc-style ceremonial pyramid anchored in Classic Maya trade networks.,1
+maya-classic-period,chichen-itza-el-castillo,Chichén Itzá (El Castillo),Yucatán,religious-center,Equinox-aligned step pyramid blending Terminal Classic Maya and Toltec motifs.,1
+teotihuacan,teotihuacan-pyramid-of-the-sun,Teotihuacán (Pyramid of the Sun),San Juan Teotihuacán,capital-monument,One of the ancient world’s largest stepped pyramids fronting the Avenue of the Dead.,1
+tiwanaku-empire,tiwanaku-gate-of-the-sun,Tiwanaku (Gate of the Sun),Tiwanaku,religious-center,Precision-carved andesite monolith framing Lake Titicaca Altiplano rituals.,1
+empire-of-brazil,sugarloaf-mountain-pao-de-acucar,Sugarloaf Mountain (Pão de Açúcar),Rio de Janeiro,capital-monument,Iconic granite headland guarding the imperial capital bay of Rio de Janeiro.,1
+empire-of-brazil,christ-the-redeemer,Christ the Redeemer,Rio de Janeiro,capital-monument,Defining summit overlooking the former seat of the Brazilian Empire.,1
+first-mexican-empire,chapultepec-castle,Chapultepec Castle,Mexico City,imperial-palace,Hilltop royal residence overlooking the valley of Mexico City.,1
+spanish-empire,monastery-of-el-escorial,Monastery of El Escorial,San Lorenzo de El Escorial,imperial-palace,Austere granite palace-monastery built by Philip II to administer Spain’s global empire.,1
+spanish-empire,seville-cathedral-giralda,Seville Cathedral & Giralda,Seville,religious-center,Colossal Gothic cathedral funded by transatlantic fleet wealth from the Indies.,1
+spanish-empire,alcazar-of-seville,Alcázar of Seville,Seville,imperial-palace,Mudéjar royal residence housing Spain’s colonial Casa de Contratación era.,1
+spanish-empire,alcazar-of-segovia,Alcázar of Segovia,Segovia,fortification,Cliffside Castilian fortress crowning the crown’s Iberian heartland.,1
+spanish-empire,castillo-de-san-marcos,Castillo de San Marcos,St. Augustine,fortification,Coquina-stone star fort defending Spain’s Florida maritime treasure lane.,1
+spanish-empire,plaza-de-armas-cathedral-of-cusco,Plaza de Armas & Cathedral of Cusco,Cusco,capital-monument,Colonial monumental square layering Spanish Baroque atop Inca foundations.,1
+portuguese-empire,belem-tower,Belém Tower,Lisbon,fortification,Manueline limestone bastion guarding the Tagus departure point of global fleets.,1
+portuguese-empire,jeronimos-monastery,Jerónimos Monastery,Lisbon,religious-center,Opulent Gothic cloister financed by Indian Ocean spice trade revenues.,1
+portuguese-empire,palace-of-sintra,Palace of Sintra,Sintra,imperial-palace,Royal retreat embodying Portugal’s maritime Golden Age.,1
+portuguese-empire,ruins-of-st-paul-s,Ruins of St. Paul's,Macau,religious-center,Baroque church facade overlooking the historic Portuguese outpost of Macau.,1
+french-colonial-empire,eiffel-tower,Eiffel Tower,Paris,capital-monument,Iron lattice monument erected for the 1889 Paris Universal Exposition.,1
+french-colonial-empire,palace-of-versailles,Palace of Versailles,Versailles,imperial-palace,Seat of Bourbon absolutism launching France’s first overseas colonial era.,1
+french-colonial-empire,louvre-museum,Louvre Museum,Paris,capital-monument,Former royal fortress expanded into a world museum during imperial growth.,1
+french-colonial-empire,notre-dame-de-paris,Notre-Dame de Paris,Paris,religious-center,"Gothic cathedral witnessing French royal, revolutionary, and republican eras.",1
+french-colonial-empire,sacre-cur-basilica,Sacré-Cœur Basilica,Paris,religious-center,Late-nineteenth-century basilica crowning Montmartre above Third Republic Paris.,1
+french-colonial-empire,notre-dame-basilica-of-montreal,Notre-Dame Basilica of Montreal,Montreal,religious-center,Francophone North American heritage anchored in former New France.,1
+first-french-empire,arc-de-triomphe,Arc de Triomphe,Paris,capital-monument,Neoclassical triumphal arch commissioned by Napoleon after Austerlitz.,1
+first-french-empire,les-invalides,Les Invalides,Paris,tomb-memorial,Gilded dome enshrining Napoleon Bonaparte’s monumental porphyry sarcophagus.,1
+first-french-empire,chateau-de-fontainebleau,Château de Fontainebleau,Fontainebleau,imperial-palace,Favorite imperial residence where Napoleon signed his 1814 abdication.,1
+first-french-empire,louvre-museum,Louvre Museum,Paris,capital-monument,Briefly renamed Musée Napoléon during the height of the First Empire.,1
+dutch-colonial-empire,rijksmuseum,Rijksmuseum,Amsterdam,capital-monument,National gallery preserving Golden Age maritime charts and Rembrandt masterworks.,1
+belgian-colonial-empire,grand-place,Grand Place,Brussels,capital-monument,Ornate gilded guildhall square anchoring Brussels during Belgium’s colonial era.,1
+belgian-colonial-empire,antwerp-central-station,Antwerp Central Station,Antwerp,engineering-wonder,"Monumental ""railway cathedral"" financed during King Leopold II’s reign.",1
+russian-empire,hermitage-museum-winter-palace,Hermitage Museum & Winter Palace,Saint Petersburg,imperial-palace,Emerald-and-white baroque seat of the Romanov Tsars in Saint Petersburg.,1
+russian-empire,peterhof-palace-grand-cascade,Peterhof Palace & Grand Cascade,Saint Petersburg,imperial-palace,Gilded fountain palace modeled by Peter the Great along the Gulf of Finland.,1
+russian-empire,st-basil-s-cathedral,St. Basil's Cathedral,Moscow,religious-center,Multi-colored onion-dome icon framing Moscow’s ceremonial heart.,1
+russian-empire,moscow-kremlin,Moscow Kremlin,Moscow,fortification,Fortified citadel retaining symbolic primacy alongside imperial Saint Petersburg.,1
+russian-empire,red-square,Red Square,Moscow,capital-monument,Historic civic plaza hosting imperial coronations and military parades.,1
+russian-empire,kazan-kremlin-kul-sharif-mosque,Kazan Kremlin & Kul Sharif Mosque,Kazan,fortification,Strategic Volga stronghold marking Russia’s eastward multi-ethnic expansion.,1
+soviet-union,red-square,Red Square,Moscow,capital-monument,Focal stage of twentieth-century Soviet parades and Lenin’s Mausoleum.,1
+soviet-union,moscow-kremlin,Moscow Kremlin,Moscow,capital-monument,Executive headquarters of the Communist Party and Soviet state until 1991.,1
+holy-roman-empire,prague-castle-prazsky-hrad,Prague Castle (Pražský hrad),Prague,imperial-palace,Monumental Bohemian hilltop seat of emperors including Charles IV and Rudolf II.,1
+holy-roman-empire,charles-bridge,Charles Bridge,Prague,engineering-wonder,Gothic Vltava stone crossing commissioned by Emperor Charles IV in 1357.,1
+holy-roman-empire,cologne-cathedral,Cologne Cathedral,Cologne,religious-center,Soaring Rhine Gothic cathedral anchoring the Prince-Archbishopric of Cologne.,1
+holy-roman-empire,schonbrunn-palace,Schönbrunn Palace,Vienna,imperial-palace,Habsburg baroque summer residence overlooking Vienna.,1
+german-empire,brandenburg-gate,Brandenburg Gate,Berlin,capital-monument,Neoclassical Berlin triumphal arch symbolizing Prussian and imperial unification.,1
+german-empire,reichstag-building,Reichstag Building,Berlin,capital-monument,Imperial parliament building completed in 1894 beneath a steel-and-glass dome.,1
+german-empire,sanssouci-palace,Sanssouci Palace,Potsdam,imperial-palace,Rococo Prussian palace framing Hohenzollern dynastic heritage.,1
+german-empire,neuschwanstein-castle,Neuschwanstein Castle,Schwangau,imperial-palace,Romanticist Bavarian castle built during the early decades of the German Empire.,1
+austro-hungarian-empire,schonbrunn-palace,Schönbrunn Palace,Vienna,imperial-palace,Primary summer palace of Emperor Franz Joseph I in Vienna.,1
+austro-hungarian-empire,budapest-heroes-square,Budapest Heroes' Square,Budapest,capital-monument,Millennium monument celebrating Hungary inside the Dual Monarchy.,1
+polish-lithuanian-commonwealth,wawel-royal-castle,Wawel Royal Castle,Kraków,imperial-palace,Renaissance royal residence in Kraków hosting historic coronations.,1
+polish-lithuanian-commonwealth,warsaw-old-town,Warsaw Old Town,Warsaw,capital-monument,Historic brick capital of the unified Commonwealth after 1596.,1
+polish-lithuanian-commonwealth,malbork-castle,Malbork Castle,Malbork,fortification,Brick fortress absorbed into Royal Prussia following the Thirteen Years’ War.,1
+grand-duchy-of-lithuania,vilnius-old-town-gediminas-tower,Vilnius Old Town & Gediminas Tower,Vilnius,fortification,Hilltop red-brick citadel overlooking the Grand Duchy’s historic capital.,1
+swedish-empire,drottningholm-palace,Drottningholm Palace,Stockholm,imperial-palace,Baroque island residence erected during Sweden’s Baltic great-power century.,1
+carolingian-empire,aachen-cathedral,Aachen Cathedral,Aachen,religious-center,"Charlemagne’s octagonal Palatine Chapel, hosting over thirty imperial coronations.",1
+frankish-empire,mont-saint-michel,Mont-Saint-Michel,Normandy,religious-center,Tidal island abbey founded in the early medieval Frankish coastal realm.,1
+angevin-empire,carcassonne-citadel,Carcassonne Citadel,Carcassonne,fortification,Double-walled Occitan stronghold contested across medieval Anglo-French borders.,1
+kievan-rus,st-sophia-cathedral,St. Sophia Cathedral,Kyiv,religious-center,Golden-domed Kyiv cathedral founded by Yaroslav the Wise in the eleventh century.,1
+kievan-rus,pechersk-lavra-kyiv-monastery-of-the-caves,Pechersk Lavra (Kyiv Monastery of the Caves),Kyiv,religious-center,Orthodox monastic complex preserving chronicles of early East Slavic history.,1
+kievan-rus,suzdal-kremlin-golden-ring,Suzdal Kremlin & Golden Ring,Suzdal,fortification,Northeastern Rus’ fortified princely center along the Volga trade axis.,1
+republic-of-venice,piazza-san-marco,Piazza San Marco,Venice,capital-monument,Civic and ceremonial salon uniting Venice’s political and mercantile elites.,1
+republic-of-venice,doge-s-palace,Doge's Palace,Venice,imperial-palace,Pink-and-white Gothic seat of the Doge and Great Council of Venice.,1
+republic-of-venice,rialto-bridge,Rialto Bridge,Venice,engineering-wonder,Iconic stone arch spanning the Grand Canal at the heart of global trade.,1
+republic-of-venice,piazza-san-marco-doge-s-bridge-of-sighs,Piazza San Marco Doge's Bridge of Sighs,Venice,capital-monument,Enclosed limestone passage linking the Doge’s Palace interrogation rooms to prison.,1
+republic-of-genoa,genoa-palazzi-dei-rolli,Genoa Palazzi dei Rolli,Genoa,imperial-palace,Renaissance merchant palaces hosting visiting monarchs across Genoese banking networks.,1
+republic-of-genoa,galata-tower,Galata Tower,Istanbul,fortification,Originally built in 1348 as the Christea Turris defending Genoa’s Black Sea trade colony.,1
+first-bulgarian-empire,rila-monastery,Rila Monastery,Rila,religious-center,Founded during Tsar Peter I’s reign in the tenth-century First Bulgarian Empire.,1

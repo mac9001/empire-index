@@ -1,0 +1,8 @@
+id,name,sort_order,description
+europe-mediterranean,Europe & Mediterranean,1,"Continental empires, thalassocracies, feudal realms, and overseas colonial powers anchored around the Mediterranean basin and Europe."
+middle-east-north-africa,Middle East & North Africa,2,"Fertile Crescent civilizations, Egyptian kingdoms, Persian imperial dynasties, and Islamic caliphates spanning the Levant, Nile, Iran, and Maghreb."
+east-asia,East Asia,3,"Dynastic empires of the Yellow and Yangtze valleys, the Korean Peninsula, the Japanese archipelago, and the Tibetan Plateau."
+south-southeast-asia,South & Southeast Asia,4,"Subcontinental agrarian powers, maritime Buddhist-Hindu kingdoms, and monsoon-networked empires across India and Southeast Asia."
+central-asian-steppe,Central Asian Steppe,5,"Nomadic confederations, Turkic khaganates, Mongol successor khanates, and Silk Road oasis empires crossing Eurasia."
+sub-saharan-africa,Sub-Saharan Africa,6,"Trans-Saharan trade empires, Horn of Africa highlands states, West African forest kingdoms, and southern African warrior states."
+americas,Americas,7,"Highland Andean states, Mesoamerican imperial leagues, classic city-state networks, and post-colonial American empires."

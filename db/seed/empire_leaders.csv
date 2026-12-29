@@ -1,0 +1,246 @@
+empire_id,leader_id,leader_name,relation_type,note,has_image
+roman-empire,augustus,Augustus,founder,First Roman Emperor who inaugurated the Principate and Pax Romana.,1
+roman-empire,trajan,Trajan,peak-ruler,Brought the Roman Empire to its greatest territorial extent in 117 CE.,1
+roman-empire,hadrian,Hadrian,reformer,Consolidated imperial borders with stone frontiers and monumental public works.,1
+roman-empire,diocletian,Diocletian,reformer,Created the Tetrarchy and reorganized provincial administration to end the Third-Century Crisis.,1
+roman-empire,constantine-the-great,Constantine the Great,reformer,Legalized Christianity and founded Constantinople as the new eastern capital.,1
+roman-empire,theodosius-i,Theodosius I,final-ruler,Last emperor to rule both the unified Eastern and Western Roman halves.,1
+roman-empire,vespasian,Vespasian,peak-ruler,Restored fiscal stability after civil war and commissioned the Flavian Amphitheatre (Colosseum).,1
+roman-empire,julius-caesar,Julius Caesar,general,Dictator whose Gallic conquests and reforms dismantled the Republic and paved the Principate.,1
+roman-empire,scipio-africanus,Scipio Africanus,general,"Defeated Hannibal at Zama, clearing the path to Roman Mediterranean hegemony.",1
+roman-empire,pompey-the-great,Pompey the Great,general,Conquered the eastern Mediterranean and reshaped Roman client kingdoms.,1
+roman-empire,cicero,Cicero,philosopher-scholar,Statesman and orator defining late Republican civic law and rhetoric.,1
+roman-empire,virgil,Virgil,philosopher-scholar,Augustan poet whose Aeneid articulated Rome’s imperial destiny.,1
+roman-empire,saint-paul-the-apostle,Saint Paul the Apostle,philosopher-scholar,Traveled Roman road and sea lanes spreading early Christianity across provinces.,1
+roman-empire,saint-augustine-of-hippo,Saint Augustine of Hippo,philosopher-scholar,Bishop of Hippo whose theology reshaped late Roman and medieval Latin thought.,1
+roman-empire,jesus-of-nazareth,Jesus of Nazareth,philosopher-scholar,Taught in Roman Judea; the faith inspired by his life became the empire’s state religion.,1
+roman-empire,plotinus,Plotinus,philosopher-scholar,Neoplatonist philosopher working in third-century Rome and Alexandria.,1
+british-empire,queen-victoria,Queen Victoria,peak-ruler,Monarch presiding over the peak industrial and global expansion of the Victorian Empire.,1
+british-empire,elizabeth-i,Elizabeth I,founder,Backed early oceanic charters and naval victories launching England’s Atlantic reach.,1
+british-empire,winston-churchill,Winston Churchill,peak-ruler,Led Britain and the Commonwealth coalition through World War II.,1
+british-empire,queen-elizabeth-ii,Queen Elizabeth II,final-ruler,Reigned through late imperial decolonization and the transition to the Commonwealth.,1
+british-empire,horatio-nelson,Horatio Nelson,general,Secured global British naval supremacy at the Battle of Trafalgar (1805).,1
+british-empire,john-churchill-duke-of-marlborough,"John Churchill, Duke of Marlborough",general,Commanded Allied armies during the War of the Spanish Succession.,1
+british-empire,william-slim,William Slim,general,Led the multi-ethnic Fourteenth Army in the Burma campaign of World War II.,1
+british-empire,john-monash,John Monash,general,Australian corps commander pioneering combined-arms tactics in 1918.,1
+british-empire,james-cook,James Cook,reformer,"Charted the Pacific, Australia, and New Zealand for the Royal Navy.",1
+british-empire,mahatma-gandhi,Mahatma Gandhi,reformer,Led nonviolent resistance hastening the independence of British India.,1
+british-empire,kate-sheppard,Kate Sheppard,reformer,Campaigned in colonial New Zealand to achieve the world’s first national women’s suffrage.,1
+british-empire,isaac-newton,Isaac Newton,philosopher-scholar,Lucasian Professor whose physics anchored Britain’s Enlightenment scientific dominance.,1
+british-empire,charles-darwin,Charles Darwin,philosopher-scholar,Naturalist aboard HMS Beagle whose evolutionary theory transformed modern biology.,1
+british-empire,adam-smith,Adam Smith,philosopher-scholar,Scottish economist whose Wealth of Nations critiqued mercantilism across the empire.,1
+british-empire,john-locke,John Locke,philosopher-scholar,Political philosopher shaping English constitutionalism and imperial colonial debates.,1
+british-empire,michael-faraday,Michael Faraday,philosopher-scholar,Royal Institution pioneer whose electromagnetism powered Victorian industry.,1
+british-empire,james-clerk-maxwell,James Clerk Maxwell,philosopher-scholar,"Unified electricity and magnetism, enabling global wireless telegraphy.",1
+british-empire,james-watt,James Watt,philosopher-scholar,Improved the steam engine that drove Britain’s industrial and maritime expansion.,1
+british-empire,john-maynard-keynes,John Maynard Keynes,philosopher-scholar,Cambridge economist shaping post-war British and global financial institutions.,1
+british-empire,florence-nightingale,Florence Nightingale,reformer,Reformed military medicine and nursing during the Crimean War.,1
+british-empire,william-wilberforce,William Wilberforce,reformer,Led the parliamentary campaign abolishing the British transatlantic slave trade.,1
+british-empire,john-stuart-mill,John Stuart Mill,philosopher-scholar,Utilitarian philosopher and East India Company examiner writing on liberty.,1
+british-empire,edmund-burke,Edmund Burke,philosopher-scholar,Statesman arguing for colonial restraint and accountability in British India.,1
+british-empire,jeremy-bentham,Jeremy Bentham,philosopher-scholar,Legal reformer whose utilitarian jurisprudence influenced colonial administrative codes.,1
+mongol-empire,genghis-khan,Genghis Khan,founder,Unified the nomadic steppe tribes in 1206 and forged the largest contiguous land empire.,1
+mongol-empire,kublai-khan,Kublai Khan,peak-ruler,Grandson of Genghis Khan who expanded Mongol authority across all of China.,1
+mongol-empire,subutai,Subutai,general,Master strategist leading Mongol campaigns from the Yellow River to Central Europe.,1
+mongol-empire,marco-polo,Marco Polo,philosopher-scholar,Venetian traveler documenting the Pax Mongolica postal and court network.,1
+yuan-dynasty,kublai-khan,Kublai Khan,founder,Established the Yuan Dynasty in Dadu (Beijing) and unified Song China in 1279.,1
+yuan-dynasty,marco-polo,Marco Polo,philosopher-scholar,Served in Kublai Khan’s court and introduced Europe to Yuan paper money and coal.,1
+timurid-empire,timur,Timur,founder,"Conquered from Anatolia to Delhi, turning Samarkand into the jewel of the Timurid Renaissance.",1
+timurid-empire,babur,Babur,final-ruler,Descendant of Timur who lost Fergana before founding the Mughal Empire in India.,1
+golden-horde,subutai,Subutai,general,Co-architect of the western steppe campaigns establishing the Jochid realm.,1
+ilkhanate,kublai-khan,Kublai Khan,peak-ruler,Recognized Great Khan whose brother Hulagu founded the Ilkhanate in Iran.,1
+chagatai-khanate,timur,Timur,general,Rose within the fractured Chagatai realm before launching his imperial dynasty.,1
+ottoman-empire,osman-i,Osman I,founder,Eponymous founder of the Ottoman beylik in northwestern Anatolia.,1
+ottoman-empire,mehmed-ii,Mehmed II,peak-ruler,"Captured Constantinople in 1453, transforming the realm into an imperial superpower.",1
+ottoman-empire,suleiman-the-magnificent,Suleiman the Magnificent,peak-ruler,"Lawgiver presiding over Ottoman architectural, naval, and territorial zenith.",1
+ottoman-empire,mustafa-kemal-ataturk,Mustafa Kemal Atatürk,final-ruler,Ottoman general who abolished the Sultanate and founded the Republic of Turkey.,1
+achaemenid-empire,cyrus-the-great,Cyrus the Great,founder,United the Medes and Persians and issued the famed edict of religious tolerance.,1
+achaemenid-empire,darius-i,Darius I,peak-ruler,"Organized satrapies, gold coinage, Persepolis, and the Royal Road.",1
+achaemenid-empire,xerxes-i,Xerxes I,peak-ruler,Directed monumental Persepolis construction and the 480 BCE expedition into Greece.,1
+sasanian-empire,ardashir-i,Ardashir I,founder,Overthrew the Parthians in 224 CE to restore centralized Persian kingship.,1
+sasanian-empire,shapur-i,Shapur I,peak-ruler,Defeated three Roman emperors and expanded Sasanian sway across Mesopotamia.,1
+sasanian-empire,khosrow-i,Khosrow I,reformer,"Enacted landmark tax, military, and scholarly reforms rivaling Justinian’s Byzantium.",1
+safavid-empire,ismail-i,Ismail I,founder,"Proclaimed Shah in 1501, unifying Iran under Twelver Shia Islam.",1
+safavid-empire,abbas-the-great,Abbas the Great,peak-ruler,Modernized the Safavid army and rebuilt Isfahan around Naqsh-e Jahan Square.,1
+qin-dynasty,qin-shi-huang,Qin Shi Huang,founder,First Emperor of China who unified the Warring States and standardized script and measures.,1
+qin-dynasty,han-feizi,Han Feizi,philosopher-scholar,Legalist thinker whose statecraft doctrine guided Qin imperial administration.,1
+han-dynasty,emperor-wu-of-han,Emperor Wu of Han,peak-ruler,"Expanded Han rule into Central Asia, opened the Silk Road, and promoted Confucianism.",1
+han-dynasty,emperor-guangwu-of-han,Emperor Guangwu of Han,reformer,Restored the dynasty as the Eastern Han after Wang Mang’s interregnum.,1
+han-dynasty,cai-lun,Cai Lun,reformer,Imperial court official credited with standardizing the papermaking process.,1
+han-dynasty,ban-chao,Ban Chao,general,Restored Han protectorate authority across the Tarim Basin Silk Road oases.,1
+tang-dynasty,emperor-taizong-of-tang,Emperor Taizong of Tang,founder,Co-founder whose Zhenguan Reign inaugurated Tang cosmopolitan strength.,1
+tang-dynasty,wu-zetian,Wu Zetian,peak-ruler,"Only female emperor in Chinese history, expanding the exam system and frontier armies.",1
+tang-dynasty,li-jing,Li Jing,general,Brilliant Tang strategist defeating both the Eastern Turks and Tuyuhun.,1
+tang-dynasty,xuanzang,Xuanzang,philosopher-scholar,Buddhist monk whose journey to India enriched Tang scholarship and literature.,1
+song-dynasty,emperor-taizu-of-song,Emperor Taizu of Song,founder,Unified core China in 960 while elevating civil bureaucrats above generals.,1
+song-dynasty,zhu-xi,Zhu Xi,philosopher-scholar,Synthesized Neo-Confucian philosophy shaping East Asian exams for centuries.,1
+song-dynasty,yue-fei,Yue Fei,general,Famed Southern Song commander defending the Yangtze heartland against Jin armies.,1
+ming-dynasty,hongwu-emperor,Hongwu Emperor,founder,Expelled the Yuan Mongols and built centralized Ming governance in Nanjing.,1
+ming-dynasty,yongle-emperor,Yongle Emperor,peak-ruler,"Relocated the capital to Beijing, built the Forbidden City, and launched treasure fleets.",1
+ming-dynasty,zheng-he,Zheng He,general,Admiral leading seven massive oceanic diplomacy voyages across Asia to East Africa.,1
+ming-dynasty,qi-jiguang,Qi Jiguang,general,Reorganized coastal defenses and fortified sections of the Ming Great Wall.,1
+ming-dynasty,wang-yangming,Wang Yangming,philosopher-scholar,General and Neo-Confucian philosopher emphasizing unity of knowledge and action.,1
+qing-dynasty,kangxi-emperor,Kangxi Emperor,peak-ruler,"China’s longest-reigning emperor, consolidating borders and compiling classical dictionaries.",1
+qing-dynasty,qianlong-emperor,Qianlong Emperor,peak-ruler,"Oversaw Qing territorial zenith across Tibet, Xinjiang, and Mongolia.",1
+qing-dynasty,zeng-guofan,Zeng Guofan,general,Organized the Xiang Army and launched early Qing industrial self-strengthening.,1
+qing-dynasty,empress-dowager-cixi,Empress Dowager Cixi,final-ruler,Dominant late-Qing court regent navigating foreign encroachment and delayed reforms.,1
+qing-dynasty,qiu-jin,Qiu Jin,reformer,Revolutionary writer and feminist advocating the end of Qing imperial rule.,1
+qing-dynasty,sun-yat-sen,Sun Yat-sen,final-ruler,Revolutionary leader whose Xinhai movement ended the Qing Dynasty in 1912.,1
+byzantine-empire,constantine-the-great,Constantine the Great,founder,"Refounded Byzantium as Constantinople in 330 CE, launching the Eastern Empire.",1
+byzantine-empire,justinian-i,Justinian I,peak-ruler,"Codified Roman law, reconquered Italy and North Africa, and built Hagia Sophia.",1
+byzantine-empire,empress-theodora,Empress Theodora,peak-ruler,Co-ruler strengthening women’s legal protections and anchoring imperial resolve during Nika riots.,1
+byzantine-empire,narses,Narses,general,Commanded Byzantine armies securing Italy during Justinian’s Gothic War.,1
+byzantine-empire,basil-ii,Basil II,peak-ruler,"Restored Byzantine dominance across the Balkans, southern Italy, and the Caucasus.",1
+macedonian-empire,philip-ii-of-macedon,Philip II of Macedon,founder,Built the sarissa phalanx and unified mainland Greece under Macedonian leadership.,1
+macedonian-empire,alexander-the-great,Alexander the Great,peak-ruler,Conquered the Achaemenid Empire from Egypt to the Indus River by age thirty-two.,1
+macedonian-empire,aristotle,Aristotle,philosopher-scholar,Royal tutor to Alexander whose treatises shaped centuries of science and logic.,1
+ptolemaic-kingdom,ptolemy-i-soter,Ptolemy I Soter,founder,Alexander’s general who founded the dynasty and initiated Alexandria’s Great Library.,1
+ptolemaic-kingdom,cleopatra-vii,Cleopatra VII,final-ruler,Polyglot queen navigating late Hellenistic diplomacy with Caesar and Mark Antony.,1
+ptolemaic-kingdom,euclid,Euclid,philosopher-scholar,"Compiled the Elements in Alexandria, grounding geometry for two millennia.",1
+seleucid-empire,alexander-the-great,Alexander the Great,founder,Conquered the Asian lands partitioned after his death into the Seleucid realm.,1
+spanish-empire,isabella-i-of-castile,Isabella I of Castile,founder,Sponsored Columbus’s 1492 voyage launching Spain’s Atlantic and global empire.,1
+spanish-empire,charles-v-holy-roman-emperor,"Charles V, Holy Roman Emperor",peak-ruler,United Habsburg European crowns with vast new viceroyalties in the Americas.,1
+spanish-empire,philip-ii-of-spain,Philip II of Spain,peak-ruler,"Administered a global realm spanning Iberia, the Americas, and the Philippines from El Escorial.",1
+spanish-empire,christopher-columbus,Christopher Columbus,general,Navigator opening permanent transatlantic contact under Castilian sponsorship.,1
+spanish-empire,hernan-cortes,Hernán Cortés,general,Led the expedition and indigenous alliances that toppled the Aztec Triple Alliance.,1
+spanish-empire,francisco-pizarro,Francisco Pizarro,general,Captured Cajamarca and subdued the core provinces of the Inca Empire.,1
+spanish-empire,ferdinand-magellan,Ferdinand Magellan,general,Led the Spanish-funded fleet completing history’s first global circumnavigation.,1
+spanish-empire,bartolome-de-las-casas,Bartolomé de las Casas,reformer,Dominican friar advocating indigenous rights before the Spanish Crown.,1
+spanish-empire,miguel-de-cervantes,Miguel de Cervantes,philosopher-scholar,Soldier and novelist authoring Don Quixote during Spain’s Golden Age.,1
+spanish-empire,pedro-calderon-de-la-barca,Pedro Calderón de la Barca,philosopher-scholar,Playwright embodying Baroque theater under Habsburg Madrid.,1
+portuguese-empire,vasco-da-gama,Vasco da Gama,founder,Charted the direct sea route around Africa to India in 1498.,1
+portuguese-empire,ferdinand-magellan,Ferdinand Magellan,general,Portuguese-born navigator whose oceanic skill shaped early global maritime routes.,1
+dutch-colonial-empire,william-the-silent,William the Silent,founder,Led the Dutch Revolt securing the maritime Republic’s independence.,1
+dutch-colonial-empire,abel-tasman,Abel Tasman,general,"VOC navigator charting Tasmania, New Zealand, and northern Australia.",1
+dutch-colonial-empire,henry-hudson,Henry Hudson,general,Explored the North American river bearing his name for the Dutch East India Company.,1
+dutch-colonial-empire,kartini,Kartini,reformer,Javanese pioneer advocating women’s education inside the Dutch East Indies.,1
+dutch-colonial-empire,baruch-spinoza,Baruch Spinoza,philosopher-scholar,Amsterdam philosopher shaping Enlightenment rationalism during the Dutch Golden Age.,1
+dutch-colonial-empire,rembrandt-van-rijn,Rembrandt van Rijn,philosopher-scholar,Master painter capturing the commercial vitality of Golden Age Amsterdam.,1
+dutch-colonial-empire,johannes-vermeer,Johannes Vermeer,philosopher-scholar,Delft painter whose luminous interiors reflect global Dutch maritime trade.,1
+french-colonial-empire,louis-xiv,Louis XIV,peak-ruler,"Expanded French overseas colonies in North America, the Caribbean, and India.",1
+french-colonial-empire,napoleon-iii,Napoleon III,peak-ruler,"Oversaw French expansion in Indochina, Algeria, and global infrastructure.",1
+french-colonial-empire,charles-de-gaulle,Charles de Gaulle,final-ruler,Presided over post-war imperial restructuring and Algerian independence.,1
+french-colonial-empire,frantz-fanon,Frantz Fanon,reformer,Psychiatrist and theorist analyzing decolonization across the French empire.,1
+french-colonial-empire,ho-chi-minh,Ho Chi Minh,reformer,Led the independence movement ending French colonial rule in Indochina.,1
+french-colonial-empire,emile-durkheim,Émile Durkheim,philosopher-scholar,Third Republic sociologist shaping modern secular civic theory.,1
+first-french-empire,napoleon-bonaparte,Napoleon Bonaparte,founder,Crowned Emperor of the French in 1804 and instituted the Napoleonic Code.,1
+first-french-empire,louis-nicolas-davout,Louis-Nicolas Davout,general,Undefeated Marshal winning decisive corps actions at Auerstedt and Eckmühl.,1
+frankish-empire,clovis-i,Clovis I,founder,United the Frankish tribes and converted to Nicene Christianity around 496 CE.,1
+carolingian-empire,charlemagne,Charlemagne,founder,"Crowned Emperor of the Romans in 800, launching the Carolingian Renaissance.",1
+angevin-empire,henry-ii-of-england,Henry II of England,founder,Built the cross-Channel realm and laid foundations of English Common Law.,1
+angevin-empire,eleanor-of-aquitaine,Eleanor of Aquitaine,peak-ruler,Duchess and queen whose lands anchored the southern half of the Angevin Empire.,1
+angevin-empire,philip-ii-of-france,Philip II of France,final-ruler,"French rival who seized Normandy and Anjou, shattering the Angevin continental core.",1
+russian-empire,peter-the-great,Peter the Great,founder,Proclaimed the Russian Empire in 1721 and founded Saint Petersburg.,1
+russian-empire,catherine-the-great,Catherine the Great,peak-ruler,Expanded borders to the Black Sea and promoted Enlightenment court culture.,1
+russian-empire,alexander-ii-of-russia,Alexander II of Russia,reformer,Emancipated the serfs in 1861 and modernized Russian courts and local zemstvos.,1
+russian-empire,aleksei-brusilov,Aleksei Brusilov,general,Devised the innovative 1916 offensive on the Eastern Front.,1
+russian-empire,vitus-bering,Vitus Bering,general,Mapped the North Pacific and Alaska strait for the Imperial Russian Navy.,1
+russian-empire,ivan-iv-of-russia,Ivan IV of Russia,founder,Earlier Tsar whose eastern expansion paved the way for imperial Siberia.,1
+russian-empire,leo-tolstoy,Leo Tolstoy,philosopher-scholar,Novelist chronicling imperial Russian society and the 1812 campaign.,1
+russian-empire,fyodor-dostoevsky,Fyodor Dostoevsky,philosopher-scholar,Writer exploring psychology and moral crisis in Saint Petersburg.,1
+russian-empire,dmitri-mendeleev,Dmitri Mendeleev,philosopher-scholar,Formulated the periodic table of elements at Saint Petersburg University.,1
+russian-empire,nikolai-lobachevsky,Nikolai Lobachevsky,philosopher-scholar,Pioneered non-Euclidean geometry at Kazan Imperial University.,1
+russian-empire,ivan-pavlov,Ivan Pavlov,philosopher-scholar,Nobel laureate physiologist conducting foundational conditioning research.,1
+soviet-union,vladimir-lenin,Vladimir Lenin,founder,Led the Bolshevik Revolution and established the USSR in 1922.,1
+soviet-union,joseph-stalin,Joseph Stalin,peak-ruler,"Directed forced industrialization, World War II victory, and Cold War expansion.",1
+soviet-union,mikhail-gorbachev,Mikhail Gorbachev,final-ruler,Introduced glasnost and perestroika before the USSR’s dissolution in 1991.,1
+soviet-union,georgy-zhukov,Georgy Zhukov,general,"Marshal commanding decisive Soviet victories at Moscow, Stalingrad, and Berlin.",1
+soviet-union,yuri-gagarin,Yuri Gagarin,reformer,Cosmonaut becoming the first human to orbit Earth in 1961.,1
+kievan-rus,vladimir-the-great,Vladimir the Great,peak-ruler,"Christianized Kievan Rus’ in 988, aligning the federation with Byzantine culture.",1
+kievan-rus,yaroslav-the-wise,Yaroslav the Wise,peak-ruler,Codified Russkaya Pravda and built Saint Sophia Cathedral in Kyiv.,1
+holy-roman-empire,otto-i,Otto I,founder,"Crowned Emperor in 962, inaugurating the Ottonian and Holy Roman Empire.",1
+holy-roman-empire,frederick-i-barbarossa,Frederick I Barbarossa,peak-ruler,Asserted imperial authority across Germany and northern Italy in the twelfth century.,1
+holy-roman-empire,frederick-ii-holy-roman-emperor,"Frederick II, Holy Roman Emperor",peak-ruler,Polyglot emperor fostering science and diplomacy from Sicily to Germany.,1
+holy-roman-empire,charles-iv-holy-roman-emperor,"Charles IV, Holy Roman Emperor",reformer,Issued the Golden Bull of 1356 and transformed Prague into an imperial capital.,1
+holy-roman-empire,charles-v-holy-roman-emperor,"Charles V, Holy Roman Emperor",peak-ruler,"Ruled across Central Europe, Spain, and the Americas during the Reformation.",1
+holy-roman-empire,albrecht-von-wallenstein,Albrecht von Wallenstein,general,Imperial generalissimo of the Thirty Years’ War.,1
+holy-roman-empire,johannes-gutenberg,Johannes Gutenberg,philosopher-scholar,"Invented movable-type metal printing in Mainz, revolutionizing European literacy.",1
+holy-roman-empire,martin-luther,Martin Luther,reformer,Launched the Protestant Reformation reshuffling the empire’s confessional map.,1
+holy-roman-empire,johannes-kepler,Johannes Kepler,philosopher-scholar,Imperial mathematician discovering the laws of planetary motion.,1
+holy-roman-empire,johann-sebastian-bach,Johann Sebastian Bach,philosopher-scholar,Baroque composer working across Lutheran Saxony and Thuringia.,1
+holy-roman-empire,gottfried-wilhelm-leibniz,Gottfried Wilhelm Leibniz,philosopher-scholar,Co-invented calculus and served Hanoverian courts across the empire.,1
+german-empire,otto-von-bismarck,Otto von Bismarck,founder,Unified Germany in 1871 and authored Europe’s pioneering welfare legislation.,1
+german-empire,helmuth-von-moltke-the-elder,Helmuth von Moltke the Elder,general,Chief of Staff orchestrating rapid rail-mobilized wars of unification.,1
+german-empire,max-planck,Max Planck,philosopher-scholar,Berlin physicist originating quantum theory in 1900.,1
+german-empire,werner-heisenberg,Werner Heisenberg,philosopher-scholar,Pioneered quantum mechanics following his formative education in imperial Munich.,1
+german-empire,wilhelm-rontgen,Wilhelm Röntgen,philosopher-scholar,"Discovered X-rays in 1895, winning the first Nobel Prize in Physics.",1
+german-empire,max-weber,Max Weber,philosopher-scholar,Sociologist analyzing bureaucracy and modern capitalism in imperial Germany.,1
+german-empire,albert-einstein,Albert Einstein,philosopher-scholar,Developed special and general relativity while working in Berlin and Bern.,1
+german-empire,albert-schweitzer,Albert Schweitzer,reformer,Physician and philosopher born in imperial Alsace before founding Lambaréné hospital.,1
+austro-hungarian-empire,sigmund-freud,Sigmund Freud,philosopher-scholar,Founded psychoanalysis amid fin-de-siècle Vienna’s intellectual ferment.,1
+austro-hungarian-empire,ludwig-wittgenstein,Ludwig Wittgenstein,philosopher-scholar,Viennese philosopher reshaping twentieth-century logic and language.,1
+austro-hungarian-empire,john-von-neumann,John von Neumann,philosopher-scholar,Budapest-born mathematician pioneering computing and game theory.,1
+austro-hungarian-empire,edmund-husserl,Edmund Husserl,philosopher-scholar,Moravia-born founder of modern phenomenology.,1
+austro-hungarian-empire,gregor-mendel,Gregor Mendel,philosopher-scholar,Brno monk whose pea experiments founded genetics within the Habsburg realm.,1
+swedish-empire,gustavus-adolphus,Gustavus Adolphus,peak-ruler,Modernized combined-arms warfare during Sweden’s Thirty Years’ War ascendancy.,1
+polish-lithuanian-commonwealth,tadeusz-kosciuszko,Tadeusz Kościuszko,general,Engineer and commander defending the late Commonwealth and American liberty.,1
+polish-lithuanian-commonwealth,jan-karol-chodkiewicz,Jan Karol Chodkiewicz,general,Winged Hussar commander winning the dramatic Battle of Kircholm (1605).,1
+polish-lithuanian-commonwealth,nicolaus-copernicus,Nicolaus Copernicus,philosopher-scholar,Renaissance astronomer in Royal Prussia formulating heliocentric theory.,1
+maurya-empire,chandragupta-maurya,Chandragupta Maurya,founder,United northern India around 322 BCE after the withdrawal of Alexander’s garrisons.,1
+maurya-empire,ashoka,Ashoka,peak-ruler,Broadcast stone dharma edicts and propelled Buddhism across Asia.,1
+maurya-empire,chanakya,Chanakya,philosopher-scholar,Chief adviser credited with the Arthashastra treatise on imperial statecraft.,1
+gupta-empire,chandragupta-ii,Chandragupta II,peak-ruler,Presided over India’s Classical Golden Age of Sanskrit arts and science.,1
+chola-empire,rajaraja-i,Rajaraja I,peak-ruler,Expanded Chola naval power and erected the towering Brihadeeswarar Temple.,1
+chola-empire,rajendra-i,Rajendra I,peak-ruler,Led overseas naval expeditions reaching the Ganges and Srivijaya in Sumatra.,1
+maratha-empire,shivaji,Shivaji,founder,Established sovereign Maratha administration and coastal forts in 1674.,1
+maratha-empire,baji-rao-i,Baji Rao I,peak-ruler,Undefeated Peshwa expanding Maratha sway rapidly across central and northern India.,1
+mughal-empire,babur,Babur,founder,Won the Battle of Panipat (1526) to establish Mughal rule in northern India.,1
+mughal-empire,akbar,Akbar,peak-ruler,"Consolidated revenue surveys, Rajput alliances, and religious dialogue across India.",1
+mughal-empire,shah-jahan,Shah Jahan,peak-ruler,Sponsored the Taj Mahal and the monumental Red Fort complex in Delhi.,1
+mughal-empire,aurangzeb,Aurangzeb,peak-ruler,Extended Mughal territorial borders to their widest span across the Deccan.,1
+delhi-sultanate,ibn-battuta,Ibn Battuta,philosopher-scholar,Served as chief qadi in Muhammad bin Tughluq’s cosmopolitan Delhi court.,1
+delhi-sultanate,guru-nanak,Guru Nanak,philosopher-scholar,Founded Sikhism in Punjab during the transition from Delhi Sultanate to Mughal era.,1
+khmer-empire,jayavarman-vii,Jayavarman VII,peak-ruler,"Constructed Angkor Thom, Bayon Temple, roads, and public hospitals across Cambodia.",1
+majapahit,gajah-mada,Gajah Mada,reformer,Prime minister uniting the archipelago under the famed Palapa oath.,1
+srivijaya,rajendra-i,Rajendra I,general,Launched the 1025 Chola maritime raid breaking Srivijaya’s strait monopoly.,1
+kushan-empire,kanishka-i,Kanishka I,peak-ruler,Sponsored the Fourth Buddhist Council and Silk Road Gandhara art.,1
+rashidun-caliphate,muhammad,Muhammad,founder,"United the Arabian Peninsula, establishing the community preceding the caliphate.",0
+rashidun-caliphate,abu-bakr,Abu Bakr,founder,First Rashidun Caliph who preserved unity and launched early expansion.,0
+rashidun-caliphate,umar-ibn-al-khattab,Umar ibn al-Khattab,peak-ruler,"Second Caliph overseeing administrative diwans and conquests across Syria, Egypt, and Iran.",0
+rashidun-caliphate,uthman-ibn-affan,Uthman ibn Affan,reformer,Third Caliph standardizing the written Quran across the growing realm.,0
+rashidun-caliphate,ali-ibn-abi-talib,Ali ibn Abi Talib,final-ruler,Fourth Rashidun Caliph revered across Islamic scholarship and statecraft.,0
+rashidun-caliphate,khalid-ibn-al-walid,Khalid ibn al-Walid,general,Commanded decisive victories at Yarmouk and across early Mesopotamian campaigns.,1
+rashidun-caliphate,amr-ibn-al-as,Amr ibn al-As,general,Led the Muslim conquest of Egypt and founded the garrison city of Fustat.,1
+umayyad-caliphate,abd-al-malik-ibn-marwan,Abd al-Malik ibn Marwan,reformer,"Arabicized the chancery, minted gold dinars, and erected the Dome of the Rock.",1
+umayyad-caliphate,tariq-ibn-ziyad,Tariq ibn Ziyad,general,"Crossed Gibraltar in 711 CE, incorporating Iberia into the caliphate.",1
+abbasid-caliphate,al-mansur,Al-Mansur,founder,Founded circular Baghdad in 762 as the empire’s new commercial and scientific capital.,1
+abbasid-caliphate,harun-al-rashid,Harun al-Rashid,peak-ruler,"Led Abbasid Baghdad at its diplomatic zenith, nurturing the House of Wisdom.",1
+abbasid-caliphate,al-khwarizmi,Al-Khwarizmi,philosopher-scholar,Baghdad scholar whose algebraic treatises gave mathematics its modern vocabulary.,1
+abbasid-caliphate,al-farabi,Al-Farabi,philosopher-scholar,Philosopher reconciling Aristotelian and Platonic political thought in Arabic.,1
+abbasid-caliphate,ibn-sina,Ibn Sina,philosopher-scholar,Persian polymath authoring the Canon of Medicine during the Abbasid era.,1
+fatimid-caliphate,ibn-al-haytham,Ibn al-Haytham,philosopher-scholar,Pioneered experimental optics in Fatimid Cairo’s intellectual circles.,1
+mamluk-sultanate,baibars,Baibars,founder,"Defeated Mongols and Crusaders alike, solidifying Mamluk governance from Cairo.",1
+mamluk-sultanate,saladin,Saladin,founder,Ayyubid predecessor whose Cairo Citadel anchored later Mamluk military power.,1
+mamluk-sultanate,ibn-khaldun,Ibn Khaldun,philosopher-scholar,Chief Maliki judge in Cairo authoring the foundational Muqaddimah historiography.,1
+seljuk-empire,nizam-al-mulk,Nizam al-Mulk,reformer,Grand Vizier establishing iqta finance and the Nizamiyya university network.,1
+seljuk-empire,rumi,Rumi,philosopher-scholar,Sufi mystic poet flourishing in Seljuk Konya during the thirteenth century.,1
+ghaznavid-empire,ferdowsi,Ferdowsi,philosopher-scholar,Composed the monumental Persian epic Shahnameh at the Ghaznavid court.,1
+ghaznavid-empire,al-biruni,Al-Biruni,philosopher-scholar,Polymath measuring Earth’s radius and documenting India under Ghaznavid rule.,1
+old-kingdom-egypt,khufu,Khufu,peak-ruler,"Commissioned the Great Pyramid of Giza, apex of Old Kingdom stone engineering.",1
+new-kingdom-egypt,hatshepsut,Hatshepsut,peak-ruler,Female pharaoh sponsoring Punt maritime trade and monumental Karnak terraces.,1
+new-kingdom-egypt,thutmose-iii,Thutmose III,peak-ruler,Expanded Egypt’s borders to the Euphrates across seventeen military campaigns.,1
+new-kingdom-egypt,akhenaten,Akhenaten,reformer,Instituted Atenist religious reform from the planned capital Akhetaten.,1
+new-kingdom-egypt,ramesses-ii,Ramesses II,peak-ruler,Concluded the Kadesh peace treaty and built Abu Simbel and the Ramesseum.,1
+akkadian-empire,sargon-of-akkad,Sargon of Akkad,founder,Forged history’s first multi-ethnic territorial empire across Mesopotamia.,1
+neo-assyrian-empire,ashurbanipal,Ashurbanipal,peak-ruler,Assembled Nineveh’s vast cuneiform royal library preserving Gilgamesh.,1
+neo-babylonian-empire,nebuchadnezzar-ii,Nebuchadnezzar II,peak-ruler,"Rebuilt Babylon’s Ishtar Gate, Processional Way, and double defensive walls.",1
+carthaginian-empire,hannibal-barca,Hannibal Barca,general,Led Carthaginian armies and war elephants across the Alps against Rome.,1
+carthaginian-empire,scipio-africanus,Scipio Africanus,general,Roman adversary who ended Carthage’s Iberian and North African hegemony.,1
+neo-sumerian-empire,hammurabi,Hammurabi,reformer,Inherited Ur III legal and scribal traditions into the Old Babylonian law code.,1
+mali-empire,sundiata-keita,Sundiata Keita,founder,United the Mandinka provinces following the Battle of Kirina (c. 1235).,1
+mali-empire,mansa-musa,Mansa Musa,peak-ruler,Iconic ruler whose 1324 hajj put Timbuktu and West African gold on world maps.,1
+ethiopian-empire,menelik-ii,Menelik II,peak-ruler,Modernized Addis Ababa and secured sovereignty at the Battle of Adwa (1896).,1
+ethiopian-empire,haile-selassie,Haile Selassie,final-ruler,Last emperor of the Solomonic line and champion of Pan-African diplomacy.,1
+zulu-kingdom,shaka-zulu,Shaka Zulu,founder,Transformed southern African warfare through amabutho regiments and close combat.,1
+inca-empire,pachacuti,Pachacuti,founder,Transformed Cusco into the planned capital of Tawantinsuyu and commissioned Machu Picchu.,1
+aztec-empire,hernan-cortes,Hernán Cortés,general,Toppled the Triple Alliance capital Tenochtitlan in 1521 with Tlaxcalan allies.,1
+empire-of-brazil,joaquim-nabuco,Joaquim Nabuco,reformer,Diplomat and abolitionist shaping the 1888 Golden Law ending slavery in Brazil.,1
+empire-of-japan,emperor-meiji,Emperor Meiji,founder,Presided over the Meiji Restoration transforming Japan into an industrial power.,1
+empire-of-japan,ito-hirobumi,Itō Hirobumi,reformer,Drafted the Meiji Constitution and served as Japan’s first Prime Minister.,1
+empire-of-japan,emperor-hirohito,Emperor Hirohito,final-ruler,Reigned through World War II and the post-war transition to constitutional monarchy.,1
+empire-of-japan,chiune-sugihara,Chiune Sugihara,reformer,Consul who issued thousands of transit visas rescuing refugees in 1940.,1
+joseon-dynasty,sejong-the-great,Sejong the Great,peak-ruler,Commissioned the Hangul alphabet and promoted astronomy and printing.,1
+joseon-dynasty,yi-sun-sin,Yi Sun-sin,general,Undefeated naval commander defending Joseon with innovative turtle ships.,1
+tibetan-empire,songtsen-gampo,Songtsen Gampo,founder,"Unified the Tibetan Plateau, introduced script, and built Lhasa’s early palaces.",1
+republic-of-venice,marco-polo,Marco Polo,philosopher-scholar,Merchant explorer linking Venetian maritime trade with Yuan China.,1
+republic-of-genoa,christopher-columbus,Christopher Columbus,general,Genoese-born navigator whose oceanic skill reshaped Atlantic empires.,1
